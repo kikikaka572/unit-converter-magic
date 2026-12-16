@@ -1,7 +1,384 @@
 {
-  "generated_at": "2026-12-16T05:20:14.328Z",
+  "generated_at": "2026-12-16T16:25:40.475Z",
   "count": 300,
   "deals": [
+    {
+      "id": "1868cebef32ac6e5",
+      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757086",
+      "source": "ppomppu",
+      "title": "(끌올)[에픽게임즈] 스컬 앤 본즈 디럭스 에디션 외1(무료/무료)",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757086",
+      "thumbnail_url": null,
+      "description": "Skull and Bones Deluxe Editionhttps://store.epicgames.com/p/skull-and-bones--deluxe-edition안녕하세요스컬 앤...",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-16T16:07:54.000Z",
+      "fetched_at": "2026-12-16T16:25:40.472Z"
+    },
+    {
+      "id": "369065a1b24f5718",
+      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757085",
+      "source": "ppomppu",
+      "title": "[카카오] 제주 노지 조생감귤 중대과 4.5kg (9,630원 / 무배)",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757085",
+      "thumbnail_url": null,
+      "description": "AI 비파괴 당도선별로 13브릭스 보장한다고 합니다.중대과 4.5kg에 쿠폰가 9,630원이라서 가격 좋네요.",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-16T16:05:00.000Z",
+      "fetched_at": "2026-12-16T16:25:40.472Z"
+    },
+    {
+      "id": "edbd8550f81c2ed8",
+      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757084",
+      "source": "ppomppu",
+      "title": "[G마켓]한돈 목살1kg(13,900/무료)삼겹살(15,800)",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757084",
+      "thumbnail_url": null,
+      "description": "유클15% 목살 11,820 삼겹살 13,430(시크릿 중복쿠폰 2천원 랜덤11,430)아이디 3개 시크릿 중복쿠폰 2천원 다 있네요[우체국쇼핑] (농할) 국내산 한돈 삼겹살 1등...",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-16T16:02:23.000Z",
+      "fetched_at": "2026-12-16T16:25:40.472Z"
+    },
+    {
+      "id": "a0df0156b010b8e1",
+      "external_id": "https://bbs.ruliweb.com/news/board/1020/read/109934",
+      "source": "ruliweb",
+      "title": "[프랭크버거] 진격의 거인 3차 콜라보 세트 (12/16~)",
+      "url": "https://bbs.ruliweb.com/news/board/1020/read/109934",
+      "thumbnail_url": "https://i3.ruliweb.com/thumb/26/12/17/1a27f89684b1874ce.webp",
+      "description": "",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-16T15:48:01.000Z",
+      "fetched_at": "2026-12-16T16:25:40.333Z"
+    },
+    {
+      "id": "e0765cb728062e8c",
+      "external_id": "https://bbs.ruliweb.com/news/board/1020/read/109933",
+      "source": "ruliweb",
+      "title": "[네이버페이] 일일적립, 클릭 28원, 라이브예고 12원",
+      "url": "https://bbs.ruliweb.com/news/board/1020/read/109933",
+      "thumbnail_url": null,
+      "description": "",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-16T15:47:03.000Z",
+      "fetched_at": "2026-12-16T16:25:40.333Z"
+    },
+    {
+      "id": "48e6163b1ce09b52",
+      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757082",
+      "source": "ppomppu",
+      "title": "[11번가] 짱구 마우스패드 데스크 장패드 (5,950원/무료)",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757082",
+      "thumbnail_url": null,
+      "description": "책상 위에 포인트 주기 좋고 넉넉한 장패드 사이즈라 마우스와 키보드 함께 올려두고 사용하기 괜찮습니다3가지 디자인 중 선택 가능하고 T멤버십 할인가로 5,950원에 구매 ...",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-16T15:39:36.000Z",
+      "fetched_at": "2026-12-16T16:25:40.472Z"
+    },
+    {
+      "id": "48e8a95e3e003b39",
+      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757081",
+      "source": "ppomppu",
+      "title": "[지마켓] 마니커 버팔로 치킨윙 1kg x 2봉 (16,500원/무배)",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757081",
+      "thumbnail_url": null,
+      "description": "빡세일 쿠폰5%  적용하면 버팔로윙 2kg이 16,500원이라 1kg에 8,250원입니다.버팔로윙만 이고, 소비기한은 2027년 1월 22일 입니다 에어...",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-16T15:32:36.000Z",
+      "fetched_at": "2026-12-16T16:25:40.472Z"
+    },
+    {
+      "id": "1752a95d24bb9129",
+      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757080",
+      "source": "ppomppu",
+      "title": "[옥션] 국내산 깻잎김치 500g (9,690원/무배)",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757080",
+      "thumbnail_url": null,
+      "description": "깻잎김치 밥이랑 먹기 괜찮네요재료 전부 국내산에 당일 생산돼서 오네요",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-16T15:30:21.000Z",
+      "fetched_at": "2026-12-16T16:25:40.472Z"
+    },
+    {
+      "id": "bd886335271754a1",
+      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757079",
+      "source": "ppomppu",
+      "title": "[옥션] 두부 어묵바 150g x 5팩 총 25개 (8,800원/무료)",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757079",
+      "thumbnail_url": null,
+      "description": "밀가루 안들어간 두부 어묵바고 어육 함량 높아요개당 350원대에요",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-16T15:28:03.000Z",
+      "fetched_at": "2026-12-16T16:25:40.472Z"
+    },
+    {
+      "id": "499aeb2818c9a2b4",
+      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757078",
+      "source": "ppomppu",
+      "title": "[네이버] 보프 실내용 고체탈취제 5개 (43,900원/무료)",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757078",
+      "thumbnail_url": null,
+      "description": "개당 8800원 정도네요선물용으로 좋을것 같습니다.개인적으로 빨간거보다 파란게 향은 더 좋을거 같네요.",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-16T15:26:09.000Z",
+      "fetched_at": "2026-12-16T16:25:40.472Z"
+    },
+    {
+      "id": "14880281aec34c5a",
+      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757077",
+      "source": "ppomppu",
+      "title": "[지마켓] 메가커피 아메리카노 (1,600원/무료)",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757077",
+      "thumbnail_url": null,
+      "description": "20% 할인해서 1600원이네요",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-16T15:22:16.000Z",
+      "fetched_at": "2026-12-16T16:25:40.472Z"
+    },
+    {
+      "id": "4c11423537fdc9b6",
+      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757076",
+      "source": "ppomppu",
+      "title": "[옥션] 맨파워 쏘팔메토 6개월분 (21,450원/무료)",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757076",
+      "thumbnail_url": null,
+      "description": "남성 활력에 좋은겁니다한캡슐 로르산 90mg + 옥타코사놀 7mg 함유 된거라 괜찮은거에요",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-16T15:19:00.000Z",
+      "fetched_at": "2026-12-16T16:25:40.472Z"
+    },
+    {
+      "id": "8376645df587acd7",
+      "external_id": "https://bbs.ruliweb.com/news/board/1020/read/109932",
+      "source": "ruliweb",
+      "title": "[파스쿠찌] 국민카드 1만원 결제시 7천원 할인 해피앱 쿠폰 (12/17)",
+      "url": "https://bbs.ruliweb.com/news/board/1020/read/109932",
+      "thumbnail_url": "https://i1.ruliweb.com/thumb/26/12/17/1a27f6a12221874ce.webp",
+      "description": "",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-16T15:13:31.000Z",
+      "fetched_at": "2026-12-16T16:25:40.333Z"
+    },
+    {
+      "id": "295f94ee4dfead4f",
+      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757075",
+      "source": "ppomppu",
+      "title": "[오늘의집] 3M 베이비핑크 라텍스 고무장갑 10개+사은품 특가전 (18,960원/무료)",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757075",
+      "thumbnail_url": null,
+      "description": "20% 상품쿠폰 적용하면 개당 1,896원에  고리집게랑 패치케어 6매 증정 있습니다라텍스라 미끄럼 방지에 좋아보이고 색상도 화사한 핑크라 무난하게 쓰기 좋습니다가성비 괜...",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-16T15:13:13.000Z",
+      "fetched_at": "2026-12-16T16:25:40.472Z"
+    },
+    {
+      "id": "57d317d814652b9c",
+      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757074",
+      "source": "ppomppu",
+      "title": "[지마켓] 배스킨라빈스 모바일 금액권 1만원 (일시사용권) (8,000원/무료)",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757074",
+      "thumbnail_url": null,
+      "description": "금액권 용도로 급할때 쓰기 좋아요1만원권 입니다최종가 8000원",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-16T15:11:51.000Z",
+      "fetched_at": "2026-12-16T16:25:40.472Z"
+    },
+    {
+      "id": "5cc2de3ae1a59b3b",
+      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757073",
+      "source": "ppomppu",
+      "title": "[네이버] 초벌 소곱창 구이 160g + 소스 (3,990원/무료)",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757073",
+      "thumbnail_url": null,
+      "description": "소대창, 소막창, 소곱창 등도 구매가능합니다4개 이상 구매시에는 치즈떡 증정 있네요집에서 간단하게 술안주로 곁들이기 괜찮을 것 같습니다",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-16T15:11:48.000Z",
+      "fetched_at": "2026-12-16T16:25:40.472Z"
+    },
+    {
+      "id": "838d84ed9e26515d",
+      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757072",
+      "source": "ppomppu",
+      "title": "[네이버](네멤) 동원 통그릴 비엔나 1kg 2개 (15,920원/무료)",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757072",
+      "thumbnail_url": null,
+      "description": "선착순 20%쿠폰프로모션 : 네이버+ 스토어놓칠 수 없는 풍성한 혜택과 다양한 상품이 가득한 지금!https://naver.me/G2YvIRE8동원 통그릴 비엔나 1kg 2개쿠폰적...",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-16T15:10:44.000Z",
+      "fetched_at": "2026-12-16T16:25:40.472Z"
+    },
+    {
+      "id": "5ceefdd54e60c188",
+      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757071",
+      "source": "ppomppu",
+      "title": "[지마켓] 한일의료기 오브휴 워셔블 이중열선 탄소 전기요 싱글 (26,500원/무료)",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757071",
+      "thumbnail_url": null,
+      "description": "12시간 타임딜 행사에요싱글사이즈 기준이고 세탁 가능해서 관리 편합니다 최종가 26,500원 나와요",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-16T15:10:40.000Z",
+      "fetched_at": "2026-12-16T16:25:40.472Z"
+    },
+    {
+      "id": "6f11448ebf53f27f",
+      "external_id": "https://bbs.ruliweb.com/news/board/1020/read/109931",
+      "source": "ruliweb",
+      "title": "[네이버쇼핑] 구글플레이 기프트코드 10만원권 7% 할인 (12/17~)",
+      "url": "https://bbs.ruliweb.com/news/board/1020/read/109931",
+      "thumbnail_url": "https://i1.ruliweb.com/thumb/26/12/17/1a27f669de91874ce.webp",
+      "description": "",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-16T15:09:26.000Z",
+      "fetched_at": "2026-12-16T16:25:40.333Z"
+    },
+    {
+      "id": "d8e3462c5f9dd300",
+      "external_id": "https://bbs.ruliweb.com/news/board/1020/read/109930",
+      "source": "ruliweb",
+      "title": "[네이버쇼핑] 멤버십 한정 선착순 쿠폰팩데이&amp;홀리데이 랜덤 쿠폰 (12/17)",
+      "url": "https://bbs.ruliweb.com/news/board/1020/read/109930",
+      "thumbnail_url": "https://i2.ruliweb.com/thumb/26/12/17/1a27f7463bb1874ce.webp",
+      "description": "",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-16T15:04:58.000Z",
+      "fetched_at": "2026-12-16T16:25:40.333Z"
+    },
+    {
+      "id": "1d85f958d88c6c94",
+      "external_id": "https://bbs.ruliweb.com/news/board/1020/read/109929",
+      "source": "ruliweb",
+      "title": "[맥도날드] 먼작귀(치이카와) 해피밀 2차 판매 주의사항 (12/17)",
+      "url": "https://bbs.ruliweb.com/news/board/1020/read/109929",
+      "thumbnail_url": "https://i1.ruliweb.com/thumb/26/12/17/1a27f609e3d1874ce.webp",
+      "description": "",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-16T15:00:07.000Z",
+      "fetched_at": "2026-12-16T16:25:40.334Z"
+    },
+    {
+      "id": "2ea68c4d2362e049",
+      "external_id": "https://bbs.ruliweb.com/news/board/1020/read/109928",
+      "source": "ruliweb",
+      "title": "[네이버] 베이스어스 초고속 보조배터리 30W 10,000mAh 19,900원",
+      "url": "https://bbs.ruliweb.com/news/board/1020/read/109928",
+      "thumbnail_url": "https://i3.ruliweb.com/thumb/26/12/16/1a27e3155685879fa.webp",
+      "description": "",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-16T10:03:12.000Z",
+      "fetched_at": "2026-12-16T16:25:40.334Z"
+    },
+    {
+      "id": "e77aed538e02f91b",
+      "external_id": "https://bbs.ruliweb.com/news/board/1020/read/109927",
+      "source": "ruliweb",
+      "title": "[키덜트쇼] 12.16 오후 8시 심형탁 X 반다이 크리스마스 특집 / 가격 다양",
+      "url": "https://bbs.ruliweb.com/news/board/1020/read/109927",
+      "thumbnail_url": null,
+      "description": "",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-16T10:00:00.000Z",
+      "fetched_at": "2026-12-16T16:25:40.334Z"
+    },
+    {
+      "id": "23aefa65e8de4649",
+      "external_id": "https://bbs.ruliweb.com/news/board/1020/read/109926",
+      "source": "ruliweb",
+      "title": "[G마켓] 삼양라면 20봉(9,900원/무배)",
+      "url": "https://bbs.ruliweb.com/news/board/1020/read/109926",
+      "thumbnail_url": "https://i2.ruliweb.com/thumb/26/12/16/1a27e277707133f58.webp",
+      "description": "",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-16T09:21:03.000Z",
+      "fetched_at": "2026-12-16T16:25:40.334Z"
+    },
+    {
+      "id": "df2e5ae6b88ab417",
+      "external_id": "https://bbs.ruliweb.com/news/board/1020/read/109925",
+      "source": "ruliweb",
+      "title": "[네이버] 컬쳐랜드상품권 5만원 (46,500원/무료)",
+      "url": "https://bbs.ruliweb.com/news/board/1020/read/109925",
+      "thumbnail_url": "https://i2.ruliweb.com/thumb/26/12/16/1a27dc0e8be5d693.webp",
+      "description": "",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-16T07:28:53.000Z",
+      "fetched_at": "2026-12-16T16:25:40.334Z"
+    },
+    {
+      "id": "ba61e8f6f553418f",
+      "external_id": "https://bbs.ruliweb.com/news/board/1020/read/109924",
+      "source": "ruliweb",
+      "title": "[네이버페이]제주항공12원",
+      "url": "https://bbs.ruliweb.com/news/board/1020/read/109924",
+      "thumbnail_url": "https://i1.ruliweb.com/thumb/26/12/16/1a27da3fb5b48e022.webp",
+      "description": "",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-16T06:57:13.000Z",
+      "fetched_at": "2026-12-16T16:25:40.334Z"
+    },
+    {
+      "id": "a7e185ba0b0c409f",
+      "external_id": "https://bbs.ruliweb.com/news/board/1020/read/109922",
+      "source": "ruliweb",
+      "title": "[11번가] 빙그레 아카페라 350ml 20입 (17,780원/무료)",
+      "url": "https://bbs.ruliweb.com/news/board/1020/read/109922",
+      "thumbnail_url": "https://i2.ruliweb.com/thumb/26/12/16/1a27d7a46e6581822.webp",
+      "description": "",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-16T06:12:24.000Z",
+      "fetched_at": "2026-12-16T16:25:40.334Z"
+    },
+    {
+      "id": "f4d092721a4d6b66",
+      "external_id": "https://bbs.ruliweb.com/news/board/1020/read/109921",
+      "source": "ruliweb",
+      "title": "[레고] 공식 온라인몰 일부 품목 30% 할인에 추가할인",
+      "url": "https://bbs.ruliweb.com/news/board/1020/read/109921",
+      "thumbnail_url": "https://i2.ruliweb.com/thumb/26/12/16/1a27d6f081c2989c.webp",
+      "description": "",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-16T06:02:36.000Z",
+      "fetched_at": "2026-12-16T16:25:40.334Z"
+    },
+    {
+      "id": "01bf8aff99f66216",
+      "external_id": "https://bbs.ruliweb.com/news/board/1020/read/109920",
+      "source": "ruliweb",
+      "title": "[노브랜드버거] 12월 와페모데이(세트 구매 시 단품 증정) / 가격 다양",
+      "url": "https://bbs.ruliweb.com/news/board/1020/read/109920",
+      "thumbnail_url": "https://i2.ruliweb.com/thumb/26/12/16/1a27d6b7f6d48bc1.webp",
+      "description": "",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-16T05:53:03.000Z",
+      "fetched_at": "2026-12-16T16:25:40.334Z"
+    },
     {
       "id": "ca3e2c6012b32d86",
       "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756932",
@@ -195,7 +572,7 @@
       "price": null,
       "category": null,
       "posted_at": "2026-12-16T04:21:42.000Z",
-      "fetched_at": "2026-12-16T05:20:14.324Z"
+      "fetched_at": "2026-12-16T16:25:40.334Z"
     },
     {
       "id": "18f42945d9ca8864",
@@ -214,14 +591,14 @@
       "id": "5c700ed92a9b8737",
       "external_id": "https://bbs.ruliweb.com/news/board/1020/read/109918",
       "source": "ruliweb",
-      "title": "[반다이몰] 메탈 스트럭쳐 RX-93 뉴 건담 응모 / 1,440,000원",
+      "title": "[반다이몰] 메탈 스트럭쳐 RX-93 뉴 건담 예약 응모 / 1,440,000원",
       "url": "https://bbs.ruliweb.com/news/board/1020/read/109918",
       "thumbnail_url": null,
       "description": "",
       "price": null,
       "category": null,
       "posted_at": "2026-12-16T03:01:00.000Z",
-      "fetched_at": "2026-12-16T05:20:14.324Z"
+      "fetched_at": "2026-12-16T16:25:40.334Z"
     },
     {
       "id": "5841d26a0706552f",
@@ -234,7 +611,7 @@
       "price": null,
       "category": null,
       "posted_at": "2026-12-16T03:00:01.000Z",
-      "fetched_at": "2026-12-16T05:20:14.324Z"
+      "fetched_at": "2026-12-16T16:25:40.334Z"
     },
     {
       "id": "3ec7b0295a48c6f8",
@@ -247,7 +624,7 @@
       "price": null,
       "category": null,
       "posted_at": "2026-12-16T02:13:04.000Z",
-      "fetched_at": "2026-12-16T05:20:14.324Z"
+      "fetched_at": "2026-12-16T16:25:40.334Z"
     },
     {
       "id": "8e572e1125c0cbd7",
@@ -260,7 +637,7 @@
       "price": null,
       "category": null,
       "posted_at": "2026-12-16T01:30:46.000Z",
-      "fetched_at": "2026-12-16T05:20:14.324Z"
+      "fetched_at": "2026-12-16T16:25:40.334Z"
     },
     {
       "id": "3995643c3cc5ba49",
@@ -273,7 +650,7 @@
       "price": null,
       "category": null,
       "posted_at": "2026-12-16T01:18:11.000Z",
-      "fetched_at": "2026-12-16T05:20:14.324Z"
+      "fetched_at": "2026-12-16T16:25:40.334Z"
     },
     {
       "id": "26b2ee5d4f6efdc7",
@@ -286,7 +663,7 @@
       "price": null,
       "category": null,
       "posted_at": "2026-12-16T00:46:11.000Z",
-      "fetched_at": "2026-12-16T05:20:14.324Z"
+      "fetched_at": "2026-12-16T16:25:40.334Z"
     },
     {
       "id": "317c44f2c1931fec",
@@ -299,7 +676,7 @@
       "price": null,
       "category": null,
       "posted_at": "2026-12-16T00:22:05.000Z",
-      "fetched_at": "2026-12-16T05:20:14.324Z"
+      "fetched_at": "2026-12-16T16:25:40.334Z"
     },
     {
       "id": "0cbbfe9e99d36f50",
@@ -312,7 +689,7 @@
       "price": null,
       "category": null,
       "posted_at": "2026-12-15T23:55:32.000Z",
-      "fetched_at": "2026-12-16T05:20:14.324Z"
+      "fetched_at": "2026-12-16T16:25:40.334Z"
     },
     {
       "id": "7dd2bacd01a5a8a9",
@@ -325,7 +702,7 @@
       "price": null,
       "category": null,
       "posted_at": "2026-12-15T22:43:16.000Z",
-      "fetched_at": "2026-12-16T05:20:14.324Z"
+      "fetched_at": "2026-12-16T16:25:40.334Z"
     },
     {
       "id": "3fb4d008687ff281",
@@ -338,7 +715,7 @@
       "price": null,
       "category": null,
       "posted_at": "2026-12-15T22:36:53.000Z",
-      "fetched_at": "2026-12-16T05:20:14.324Z"
+      "fetched_at": "2026-12-16T16:25:40.334Z"
     },
     {
       "id": "9dd470a3f331739c",
@@ -351,7 +728,7 @@
       "price": null,
       "category": null,
       "posted_at": "2026-12-15T22:28:04.000Z",
-      "fetched_at": "2026-12-16T05:20:14.324Z"
+      "fetched_at": "2026-12-16T16:25:40.334Z"
     },
     {
       "id": "40709fa0c21b8e1f",
@@ -364,7 +741,7 @@
       "price": null,
       "category": null,
       "posted_at": "2026-12-15T21:54:13.000Z",
-      "fetched_at": "2026-12-16T05:20:14.324Z"
+      "fetched_at": "2026-12-16T16:25:40.334Z"
     },
     {
       "id": "88e54f672b8217dc",
@@ -377,7 +754,7 @@
       "price": null,
       "category": null,
       "posted_at": "2026-12-15T18:04:06.000Z",
-      "fetched_at": "2026-12-16T05:20:14.324Z"
+      "fetched_at": "2026-12-16T16:25:40.334Z"
     },
     {
       "id": "e5777ce9626698f9",
@@ -3524,383 +3901,6 @@
       "category": null,
       "posted_at": "2026-12-08T15:29:12.000Z",
       "fetched_at": "2026-12-08T17:21:29.463Z"
-    },
-    {
-      "id": "63b9b7850da6ccdb",
-      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755044",
-      "source": "ppomppu",
-      "title": "[톡딜] 크리스마스 스노우볼 조명, 오르골, 머그컵 13종 (7,900원~/무배)",
-      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755044",
-      "thumbnail_url": null,
-      "description": "스노우볼 조명 7,900원, 크리스마스 머그컵 9,900원, 스노우볼 오르골 17,900원입니다옵션 13종 있고 연말 선물로 괜찮습니다",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-08T15:28:15.000Z",
-      "fetched_at": "2026-12-08T17:21:29.463Z"
-    },
-    {
-      "id": "8cec40cf4ad6d371",
-      "external_id": "https://bbs.ruliweb.com/news/board/1020/read/109717",
-      "source": "ruliweb",
-      "title": "[배달의민족] 네이버페이 결제 랜덤 할인 쿠폰 (~12/13)",
-      "url": "https://bbs.ruliweb.com/news/board/1020/read/109717",
-      "thumbnail_url": "https://i3.ruliweb.com/thumb/26/12/09/1a2563d1b151874ce.webp",
-      "description": "",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-08T15:27:40.000Z",
-      "fetched_at": "2026-12-09T02:58:43.842Z"
-    },
-    {
-      "id": "80614812e4b6849f",
-      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755043",
-      "source": "ppomppu",
-      "title": "[하림몰]치킨너겟2 1kg 3개 총 3kg 외(23,775원/무료)",
-      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755043",
-      "thumbnail_url": null,
-      "description": "토스페이 25프로 딜 최대할인 10만원최소결제금액 15,000원 적용가능횟수 무제한12월 브랜드데이 20프로 쿠폰다운링크 최대 1만원https://m.harimmall.com/ev...",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-08T15:26:53.000Z",
-      "fetched_at": "2026-12-08T17:21:29.463Z"
-    },
-    {
-      "id": "3343e692ef9000fb",
-      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755042",
-      "source": "ppomppu",
-      "title": "[토스] SKY 5단 음파 전동칫솔 ST10 (9,990원/무배)",
-      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755042",
-      "thumbnail_url": null,
-      "description": "토스 선착순특가로 칫솔에 칫솔모 주는 구성인데 9,990원이면 괜찮은 것 같아 올려봅니다",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-08T15:26:52.000Z",
-      "fetched_at": "2026-12-08T17:21:29.463Z"
-    },
-    {
-      "id": "332ab3506424206e",
-      "external_id": "https://bbs.ruliweb.com/news/board/1020/read/109716",
-      "source": "ruliweb",
-      "title": "[네이버페이] 일일적립, 클릭 27원, 라이브예고 15원",
-      "url": "https://bbs.ruliweb.com/news/board/1020/read/109716",
-      "thumbnail_url": null,
-      "description": "",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-08T15:19:07.000Z",
-      "fetched_at": "2026-12-09T02:58:43.842Z"
-    },
-    {
-      "id": "e4dadbf02176b054",
-      "external_id": "https://bbs.ruliweb.com/news/board/1020/read/109715",
-      "source": "ruliweb",
-      "title": "[토스] 펩시제로라임 245ml 30캔 (9,900원/무료)",
-      "url": "https://bbs.ruliweb.com/news/board/1020/read/109715",
-      "thumbnail_url": "https://i2.ruliweb.com/thumb/26/12/09/1a25634478c4fa273.webp",
-      "description": "",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-08T15:10:26.000Z",
-      "fetched_at": "2026-12-09T02:58:43.842Z"
-    },
-    {
-      "id": "60005ea2bde7c60e",
-      "external_id": "https://bbs.ruliweb.com/news/board/1020/read/109714",
-      "source": "ruliweb",
-      "title": "[스팀] Railgrade 90% 할인 / 3,200원",
-      "url": "https://bbs.ruliweb.com/news/board/1020/read/109714",
-      "thumbnail_url": "https://i3.ruliweb.com/thumb/26/12/08/1a255f55afc328ff5.webp",
-      "description": "",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-08T14:06:06.000Z",
-      "fetched_at": "2026-12-09T02:58:43.842Z"
-    },
-    {
-      "id": "bdfa94e7b79a71b5",
-      "external_id": "https://bbs.ruliweb.com/news/board/1020/read/109713",
-      "source": "ruliweb",
-      "title": "[스팀] Escape Initiative (무료)",
-      "url": "https://bbs.ruliweb.com/news/board/1020/read/109713",
-      "thumbnail_url": "https://i1.ruliweb.com/thumb/26/12/08/1a255f8d11a242da.webp",
-      "description": "",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-08T14:05:19.000Z",
-      "fetched_at": "2026-12-09T02:58:43.842Z"
-    },
-    {
-      "id": "21208fb638fd53d7",
-      "external_id": "https://bbs.ruliweb.com/news/board/1020/read/109711",
-      "source": "ruliweb",
-      "title": "[네이버]구글 플레이 기프트카드 9% 할인,19시부터 (91,000원/무료)",
-      "url": "https://bbs.ruliweb.com/news/board/1020/read/109711",
-      "thumbnail_url": "https://i2.ruliweb.com/thumb/26/12/08/1a2550fe05d2fc3f6.webp",
-      "description": "",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-08T09:52:59.000Z",
-      "fetched_at": "2026-12-09T02:58:43.842Z"
-    },
-    {
-      "id": "06927c91d0821371",
-      "external_id": "https://bbs.ruliweb.com/news/board/1020/read/109710",
-      "source": "ruliweb",
-      "title": "[쿠팡] 닥터유 다이제 초코, 312g, 2개 (5,550원/무료)",
-      "url": "https://bbs.ruliweb.com/news/board/1020/read/109710",
-      "thumbnail_url": "https://i1.ruliweb.com/thumb/26/12/08/1a2548ee1645824bf.webp",
-      "description": "",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-08T07:30:17.000Z",
-      "fetched_at": "2026-12-09T02:58:43.842Z"
-    },
-    {
-      "id": "664301d7e4d70c1b",
-      "external_id": "https://bbs.ruliweb.com/news/board/1020/read/109709",
-      "source": "ruliweb",
-      "title": "[YES24] SHIFT UP - 스텔라 블레이드 OST",
-      "url": "https://bbs.ruliweb.com/news/board/1020/read/109709",
-      "thumbnail_url": "https://i1.ruliweb.com/thumb/26/12/08/1a25460571513682e.webp",
-      "description": "",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-08T06:41:15.000Z",
-      "fetched_at": "2026-12-09T02:58:43.842Z"
-    },
-    {
-      "id": "e4ea39729de015ce",
-      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754876",
-      "source": "ppomppu",
-      "title": "[오늘의집] 아카페라 사이즈업 5종 350ml*20입 (17,231원/무배)",
-      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754876",
-      "thumbnail_url": null,
-      "description": "https://store.ohou.se/exhibitions/13062링크에서 최저가 보상제 7% 쿠폰 받고 토스페이 결제할인까지 받으세요17,231원은 아메리카노 가격이고 라떼류...",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-08T05:43:43.000Z",
-      "fetched_at": "2026-12-08T05:51:36.517Z"
-    },
-    {
-      "id": "3d66620aa2027dfa",
-      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754875",
-      "source": "ppomppu",
-      "title": "[GSSHOP]온더바디 발을 씻자 510ml 2개+리필형 500ml 2개(17,200원/무료)",
-      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754875",
-      "thumbnail_url": null,
-      "description": "토스페이 20프로 딜 최대할인 5천원최소결제금액 없음 적용가능횟수 5번혜택은 대상에 따라 적용되지 않을 수 있습니다온더바디 발을씻자 용기형 510ml 2개+리필형 500ml 2개 ...",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-08T05:43:31.000Z",
-      "fetched_at": "2026-12-08T05:51:36.517Z"
-    },
-    {
-      "id": "b2a530f55031c820",
-      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754874",
-      "source": "ppomppu",
-      "title": "[쿠팡] 제주감귤 로얄과5kg(9,800원/무료)",
-      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754874",
-      "thumbnail_url": null,
-      "description": "",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-08T05:43:12.000Z",
-      "fetched_at": "2026-12-08T05:51:36.517Z"
-    },
-    {
-      "id": "00281ce4875e6860",
-      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754873",
-      "source": "ppomppu",
-      "title": "[네이버] 무타공 접착식 케이블 전선 고정정리홀더 소형20개 대형16개 1팩 (290/3,000)",
-      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754873",
-      "thumbnail_url": null,
-      "description": "- 글쓰기 전 게시판 상단 [뽐뿌게시판 이용규칙]을 꼭 클릭해서 읽어주세요.정리맨이라 추천해요",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-08T05:43:00.000Z",
-      "fetched_at": "2026-12-08T05:51:36.517Z"
-    },
-    {
-      "id": "c52f0cca6c932776",
-      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754872",
-      "source": "ppomppu",
-      "title": "[옥션] 켈로그 시리얼 콘푸로스트 600g 3개 + 쿠키앤크림 120g (12,360원/무료)",
-      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754872",
-      "thumbnail_url": null,
-      "description": "600g 개당 4120원가격이 괜찮네요소비기한은 27년 7월까지",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-08T05:35:21.000Z",
-      "fetched_at": "2026-12-08T05:51:36.517Z"
-    },
-    {
-      "id": "b6d48bd5c053e35d",
-      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754871",
-      "source": "ppomppu",
-      "title": "[지마켓] 듀록 쫀득 삼겹살 1kg (500g X 2팩) (12,270원/무료)",
-      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754871",
-      "thumbnail_url": null,
-      "description": "해썹인증 국내산 아니고 스페인산 듀록 입니다500g 두팩 냉동 보관해두셔도 좋을것 같네요",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-08T05:35:01.000Z",
-      "fetched_at": "2026-12-08T05:51:36.517Z"
-    },
-    {
-      "id": "4d3bd02c4dcbc2a5",
-      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754870",
-      "source": "ppomppu",
-      "title": "[떠리몰] 바로먹는 국산 초당옥수수/흑찰옥수수 160g X 30개 (33,000원/무료)",
-      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754870",
-      "thumbnail_url": null,
-      "description": "바로먹는 초당옥수수/흑찰옥수수 160g 30개 개당 1,100원꼴 정가보다 꽤 저렴하네요편의점이나 온라인몰에서 사도 2천원 이하는 잘없고 이건 국내산이라 더 메리트있어보입니다&nb...",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-08T05:16:28.000Z",
-      "fetched_at": "2026-12-08T05:51:36.517Z"
-    },
-    {
-      "id": "49613c6446b534fa",
-      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754869",
-      "source": "ppomppu",
-      "title": "[G마켓] 폴햄키즈 부드럽고 편안한 레이온 긴팔 파자마 상하세트 (17,320원/3,000원)",
-      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754869",
-      "thumbnail_url": null,
-      "description": "키즈용 공용 파자마 상하세트 110~160까지 사이즈 나옵니다부드러운 레이온 재질입니다",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-08T05:11:37.000Z",
-      "fetched_at": "2026-12-08T05:51:36.517Z"
-    },
-    {
-      "id": "2ab525c50aa5c573",
-      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754868",
-      "source": "ppomppu",
-      "title": "[지마켓] 삼성 비스포크 AI 무풍클래식 2in1 에어컨 AF70F17D11GRS (1,819,080원/무료)",
-      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754868",
-      "thumbnail_url": null,
-      "description": "오늘 2시 라이브고 쿠폰과 카드할인 적용하시면 됩니다.라이브 상품권 7만원에 스마일캐시 5만원까지 받으면 체감 169만원대 나오네요.일반배관 기준 기본설치비 포함입니다",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-08T05:06:20.000Z",
-      "fetched_at": "2026-12-08T05:51:36.517Z"
-    },
-    {
-      "id": "3a8832c852704e3b",
-      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754867",
-      "source": "ppomppu",
-      "title": "[네이버] 26년 비세척 꿀고구마 3kg 중상 (7,910원/무료)",
-      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754867",
-      "thumbnail_url": null,
-      "description": "중상은 개당 70~130g이고, 좀 더 큰걸로 드시려면 210원 추가해서 130~300g 특상 고르시면 됩니다.5kg 중상은 11,830원이고 고구마말랭이도 50g 10봉에 13,...",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-08T05:02:22.000Z",
-      "fetched_at": "2026-12-08T05:51:36.517Z"
-    },
-    {
-      "id": "7e4776152a503def",
-      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754866",
-      "source": "ppomppu",
-      "title": "[카카오] 한끼통살 단백질 더 빵빵 30팩 + 닭가슴살 스틱바 (33,396원/무료)",
-      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754866",
-      "thumbnail_url": null,
-      "description": "쿠폰 모두받고 &gt;&gt; 장바구니 쿠폰 적용 &gt;&gt; 카카오페이 결제시 가격입니다증정포함 개당 1,078원 나옵니다쿠폰은 오늘 오후 5시까지라고 나와있으니 참고하세요",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-08T05:01:53.000Z",
-      "fetched_at": "2026-12-08T05:51:36.517Z"
-    },
-    {
-      "id": "243c59bc3e418017",
-      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754865",
-      "source": "ppomppu",
-      "title": "[롯데온] 자연방사 난각 1번 유정란 40구 (14,210원/무료)",
-      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754865",
-      "thumbnail_url": null,
-      "description": "난각번호 1번 유정란이고 40구로 넉넉한 구성이라계란 자주 드시는 집에서 쟁여두기 괜찮습니다소담상회 서울숲 20% 중복쿠폰 적용하면 구당 3백원대입니다",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-08T04:58:04.000Z",
-      "fetched_at": "2026-12-08T05:51:36.517Z"
-    },
-    {
-      "id": "a063d82cbe077698",
-      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754864",
-      "source": "ppomppu",
-      "title": "[G9인샵] 스카이핏 AI 스마트 글라스 (99,000원/무료)",
-      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754864",
-      "thumbnail_url": null,
-      "description": "카메라 탑재된 AI 스마트 안경입니다.사진 및 영상 촬영, ChatGPT 기반 AI 음성 대화, 실시간 통역 지원합니다.블루투스 6.0에 IPX4 생활방수 지원하네요해외여행이나 일...",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-08T04:57:56.000Z",
-      "fetched_at": "2026-12-08T05:51:36.517Z"
-    },
-    {
-      "id": "f6eb87f4bd6ffd5d",
-      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754863",
-      "source": "ppomppu",
-      "title": "[지마켓] 강진농협 탐진강 찰진 새청무쌀 10kg (29,960원/무료)",
-      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754863",
-      "thumbnail_url": null,
-      "description": "최근도정 단일품종 상등급입니다밥맛 괜찮은 품종이에요",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-08T04:57:18.000Z",
-      "fetched_at": "2026-12-08T05:51:36.517Z"
-    },
-    {
-      "id": "d890ba6562bfe31b",
-      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754862",
-      "source": "ppomppu",
-      "title": "[카카오톡딜] 농협안심한우 1++등급 불고기 200gX3팩 (26,412원, 무배)",
-      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754862",
-      "thumbnail_url": null,
-      "description": "옵션1번 불고기 200g*3팩 구매 시 가격입니다. 불고기 양념도 증정하네요!할인쿠폰 다운로드 받으세요!",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-08T04:56:03.000Z",
-      "fetched_at": "2026-12-08T05:51:36.517Z"
-    },
-    {
-      "id": "1641b834da85c425",
-      "external_id": "https://bbs.ruliweb.com/news/board/1020/read/109708",
-      "source": "ruliweb",
-      "title": "[Aliexpress] UGREEN NAS DXP 4800 PRO 8GB",
-      "url": "https://bbs.ruliweb.com/news/board/1020/read/109708",
-      "thumbnail_url": "https://i1.ruliweb.com/thumb/26/12/08/1a253e1f57f272ad2.webp",
-      "description": "",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-08T04:22:04.000Z",
-      "fetched_at": "2026-12-09T02:58:43.842Z"
-    },
-    {
-      "id": "74fd8b8c4b9c2e80",
-      "external_id": "https://bbs.ruliweb.com/news/board/1020/read/109706",
-      "source": "ruliweb",
-      "title": "[지누스] 매트리스 토퍼 프레임 연말결산 할인 (가격다양)",
-      "url": "https://bbs.ruliweb.com/news/board/1020/read/109706",
-      "thumbnail_url": "https://i3.ruliweb.com/thumb/26/12/08/1a253cf6b1c1552f7.webp",
-      "description": "",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-08T04:02:55.000Z",
-      "fetched_at": "2026-12-09T02:58:43.842Z"
-    },
-    {
-      "id": "419d7c797f6d3273",
-      "external_id": "https://bbs.ruliweb.com/news/board/1020/read/109704",
-      "source": "ruliweb",
-      "title": "[종근당건강몰] 아임비타 멀티비타민 이뮨샷 50병 (61,313원/무배)",
-      "url": "https://bbs.ruliweb.com/news/board/1020/read/109704",
-      "thumbnail_url": "https://i1.ruliweb.com/thumb/26/12/08/1a25360303dcfb62.webp",
-      "description": "",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-08T02:00:25.000Z",
-      "fetched_at": "2026-12-09T02:58:43.842Z"
     }
   ]
 }
