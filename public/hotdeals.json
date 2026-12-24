@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-12-24T18:00:10.609Z",
+  "generated_at": "2026-12-24T22:33:53.991Z",
   "count": 300,
   "deals": [
+    {
+      "id": "93ca5e8be69c28cd",
+      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758842",
+      "source": "ppomppu",
+      "title": "[지마켓] 더미식 밥알이 살아있는 백미밥 200g 24개(18,750원/무배)",
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758842",
+      "thumbnail_url": null,
+      "description": "개당 781원",
+      "price": null,
+      "category": null,
+      "posted_at": "2026-12-24T21:57:07.000Z",
+      "fetched_at": "2026-12-24T22:33:44.324Z"
+    },
     {
       "id": "0d2d9468251b5c94",
       "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758841",
@@ -13,7 +26,7 @@
       "price": null,
       "category": null,
       "posted_at": "2026-12-24T17:25:45.000Z",
-      "fetched_at": "2026-12-24T18:00:01.021Z"
+      "fetched_at": "2026-12-24T22:33:44.324Z"
     },
     {
       "id": "54798bf68ac3beac",
@@ -26,7 +39,7 @@
       "price": null,
       "category": null,
       "posted_at": "2026-12-24T16:00:32.000Z",
-      "fetched_at": "2026-12-24T18:00:01.021Z"
+      "fetched_at": "2026-12-24T22:33:44.324Z"
     },
     {
       "id": "e2ae442814a3e482",
@@ -39,7 +52,7 @@
       "price": null,
       "category": null,
       "posted_at": "2026-12-24T15:52:52.000Z",
-      "fetched_at": "2026-12-24T18:00:01.021Z"
+      "fetched_at": "2026-12-24T22:33:44.324Z"
     },
     {
       "id": "41bff4d96d25d834",
@@ -52,7 +65,7 @@
       "price": null,
       "category": null,
       "posted_at": "2026-12-24T15:36:17.000Z",
-      "fetched_at": "2026-12-24T18:00:01.021Z"
+      "fetched_at": "2026-12-24T22:33:44.324Z"
     },
     {
       "id": "5022db794b2687fd",
@@ -65,7 +78,7 @@
       "price": null,
       "category": null,
       "posted_at": "2026-12-24T15:35:10.000Z",
-      "fetched_at": "2026-12-24T18:00:01.021Z"
+      "fetched_at": "2026-12-24T22:33:44.324Z"
     },
     {
       "id": "6982a7ccc6b34e8c",
@@ -78,7 +91,7 @@
       "price": null,
       "category": null,
       "posted_at": "2026-12-24T15:30:15.000Z",
-      "fetched_at": "2026-12-24T18:00:01.021Z"
+      "fetched_at": "2026-12-24T22:33:44.324Z"
     },
     {
       "id": "84004c54ed448a03",
@@ -91,7 +104,7 @@
       "price": null,
       "category": null,
       "posted_at": "2026-12-24T15:24:33.000Z",
-      "fetched_at": "2026-12-24T18:00:01.021Z"
+      "fetched_at": "2026-12-24T22:33:44.324Z"
     },
     {
       "id": "dcb317e8c6206965",
@@ -104,7 +117,7 @@
       "price": null,
       "category": null,
       "posted_at": "2026-12-24T15:23:11.000Z",
-      "fetched_at": "2026-12-24T18:00:01.021Z"
+      "fetched_at": "2026-12-24T22:33:44.324Z"
     },
     {
       "id": "b29b8c7fe59495cf",
@@ -117,7 +130,7 @@
       "price": null,
       "category": null,
       "posted_at": "2026-12-24T15:17:26.000Z",
-      "fetched_at": "2026-12-24T18:00:01.021Z"
+      "fetched_at": "2026-12-24T22:33:44.324Z"
     },
     {
       "id": "70518bae0650ec81",
@@ -130,7 +143,7 @@
       "price": null,
       "category": null,
       "posted_at": "2026-12-24T15:09:41.000Z",
-      "fetched_at": "2026-12-24T18:00:01.021Z"
+      "fetched_at": "2026-12-24T22:33:44.324Z"
     },
     {
       "id": "096d51cc323e8e65",
@@ -143,7 +156,7 @@
       "price": null,
       "category": null,
       "posted_at": "2026-12-24T15:08:55.000Z",
-      "fetched_at": "2026-12-24T18:00:01.021Z"
+      "fetched_at": "2026-12-24T22:33:44.324Z"
     },
     {
       "id": "d069c2b44df29f66",
@@ -156,7 +169,7 @@
       "price": null,
       "category": null,
       "posted_at": "2026-12-24T15:06:12.000Z",
-      "fetched_at": "2026-12-24T18:00:01.021Z"
+      "fetched_at": "2026-12-24T22:33:44.324Z"
     },
     {
       "id": "d2ff3d36cc65ef2c",
@@ -169,7 +182,7 @@
       "price": null,
       "category": null,
       "posted_at": "2026-12-24T15:00:12.000Z",
-      "fetched_at": "2026-12-24T18:00:01.021Z"
+      "fetched_at": "2026-12-24T22:33:44.324Z"
     },
     {
       "id": "59d5a8aaa720731c",
@@ -182,7 +195,7 @@
       "price": null,
       "category": null,
       "posted_at": "2026-12-24T15:00:06.000Z",
-      "fetched_at": "2026-12-24T18:00:01.021Z"
+      "fetched_at": "2026-12-24T22:33:44.324Z"
     },
     {
       "id": "849c76083d7972c9",
@@ -3887,19 +3900,6 @@
       "price": null,
       "category": null,
       "posted_at": "2026-12-20T02:31:45.000Z",
-      "fetched_at": "2026-12-20T02:40:23.404Z"
-    },
-    {
-      "id": "fb57045ab951b385",
-      "external_id": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757714",
-      "source": "ppomppu",
-      "title": "[오늘의집] 베르블랑 섬유유연제 리필 1L 2+2 (35,010원/무배) (주방세제증정)",
-      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757714",
-      "thumbnail_url": null,
-      "description": "베르블랑 섬유유연제 리필제품 2+2 할인하네요 10퍼 상품쿠폰 적용하세요 35,010원나와요 주방세제 증정있어요",
-      "price": null,
-      "category": null,
-      "posted_at": "2026-12-20T02:20:40.000Z",
       "fetched_at": "2026-12-20T02:40:23.404Z"
     }
   ]
